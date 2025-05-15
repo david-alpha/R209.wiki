@@ -17,4 +17,4 @@ Symfony console make:auth
 
 Symfony console make:registration-form
 
-Symfony console serve –d
+Symfony server:start –d
